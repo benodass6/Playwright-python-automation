@@ -1,0 +1,32 @@
+
+# Requirements for Pmt_playwright project
+playwright
+pytest
+allure-pytest
+pytest-playwright
+
+Chat_POM_Automation/
+│
+├── Pmt_playwright/
+│   ├── pages/
+│   │   ├── base_page.py
+│   │   ├── login_page.py
+│   │   ├── dashboard_page.py
+│   │   └── __init__.py
+│   │
+│   ├── tests/
+│   │   ├── test_global_dashboard.py
+│   │   └── __init__.py
+│   │
+│   ├── utils/
+│   │   ├── config.py
+│   │   ├── helpers.py
+│   │   ├── __init__.py
+│   │
+│   └── conftest.py
+│
+├── pytest.ini
+├── README.md
+├── requirements.txt
+└── run.bat
+# Requirements for Pmt_playwright project

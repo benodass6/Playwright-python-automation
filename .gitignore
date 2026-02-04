@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+.pytest_cache/
+venv/
+
+# Playwright / reports
+allure-report/
+allure-results/
+reports/
+playwright-report/
+test-results/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+
+*.pdf
