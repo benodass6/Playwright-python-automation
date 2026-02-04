@@ -694,7 +694,4 @@ class DashboardPage(BasePage):
         )
 
         # Close popup
-           self.page.locator("//button[@aria-label='Cancel Dialog']").selector().click()
-           
            self.page.locator("//button[@aria-label='Cancel Dialog']").click()
-
