@@ -695,3 +695,13 @@ class DashboardPage(BasePage):
 
         # Close popup
            self.page.locator("//button[@aria-label='Cancel Dialog']").click()
+           
+           
+           
+           
+           
+           
+           
+           
+     # Added comment to test Git commit and push
+
