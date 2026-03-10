@@ -32,8 +32,8 @@ SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 465
 SENDER_EMAIL = "beno.a@amshuhu.com"
 SENDER_PASSWORD = "pbefecenhkayqkcx"  # your app password
-# RECEIVER_EMAIL = "beno.a@amshuhu.com"
-RECEIVER_EMAIL = ["beno.a@amshuhu.com", "punitha.a@amshuhu.com", "aravindan@amshuhu.com"]  # Multiple emails allowed
+RECEIVER_EMAIL = "beno.a@amshuhu.com"
+#RECEIVER_EMAIL = ["beno.a@amshuhu.com", "punitha.a@amshuhu.com", "aravindan@amshuhu.com"]  # Multiple emails allowed
 
 
 # ============================================================
@@ -183,8 +183,8 @@ def generate_pdf(results, directory, output_file):
 def send_pdf_email(file_path):
     msg = EmailMessage()
     msg["From"] = SENDER_EMAIL
-    # msg["To"] = RECEIVER_EMAIL
-    msg["To"] = ", ".join(RECEIVER_EMAIL) # Multiple emails allowed
+    msg["To"] = RECEIVER_EMAIL
+    #msg["To"] = ", ".join(RECEIVER_EMAIL) # Multiple emails allowed
     msg["Subject"] = "Automation Test Execution - PDF Report"
     msg.set_content(
         "Hi,\n\nPlease find attached the full execution report in PDF format.\n\nRegards,\nBeno A"
